@@ -15,7 +15,7 @@ Use the following instructions to set up your environment for the first time. Th
 7. Migrate your database to the latest version: `python manage.py migrate`
 
 ## Setup PyCharm
-1. Install **PyCharm** using the instructions on the [JetBrains website](https://www.jetbrains.com/).
+1. Install **PyCharm** using the instructions on the [JetBrains website](https://www.jetbrains.com/). You'll need the professional version to use the Django plugin (free for students).
 2. Open **PyCharm**. In the welcome screen, click **Open**.
 3. Navigate to the **lscs** project you cloned and select the **project** folder within it.
 4. After the project opens, choose **File > Settings...**.
