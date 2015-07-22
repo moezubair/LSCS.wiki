@@ -13,6 +13,14 @@ Use the following instructions to set up your environment for the first time. Th
 5. Navigate into the **project** folder within **lscs**: `cd LSCS/lscs/project`
 6. Install project dependencies in the virtual environment: `pip install -r requirements.txt`
 7. Migrate your database to the latest version: `python manage.py migrate`
+8. Open the Django shell and pre-populate the database with data:
+
+    ```
+    python manage.py shell
+    >>>import os
+    >>>os.popen('python addchecklist.py').read()
+    ```
+
 
 ## Setup PyCharm
 1. Install **PyCharm** using the instructions on the [JetBrains website](https://www.jetbrains.com/). You'll need the professional version to use the Django plugin (free for students).
